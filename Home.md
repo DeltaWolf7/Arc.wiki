@@ -30,3 +30,7 @@ This is only required if you have not installed Arc in the root of your site.
 Original line: 'RewriteRule ^(.*)$ /index.php?url=$1 [L,QSA]'
 
 Change: 'RewriteRule ^(.*)$ /mydirectory/index.php?url=$1 [L,QSA]'
+
+Creating Modules
+================
+For steps on how to create modules, see Creating Modules
