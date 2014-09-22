@@ -4,9 +4,9 @@ Here you can find some of the information needed for installing an using the Arc
 
 Requirements
 ============
-Any web server supporting URL Rewrites (Apache recommended)
-PHP5+
-MySQL
+ - Any web server supporting URL Rewrites (Apache recommended)
+ - PHP5+
+ - MySQL
 
 Installation
 ============
@@ -17,13 +17,13 @@ Installation
 
 Default username/password
 =========================
-Username: user@localhost
+Username: 'user@localhost'
 
-Password: password
+Password: 'password'
 
-HTACCESS note
+.htaccess Note
 =============
-You may need to modify the the final line of the .htaccess file for subdirectories.
+You will need to modify the the final line of the .htaccess file if your using subdirectories.
 
 This is only required if you have not installed Arc in the root of your site.
 
