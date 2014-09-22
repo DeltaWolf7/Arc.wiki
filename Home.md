@@ -33,4 +33,4 @@ Change: 'RewriteRule ^(.*)$ /mydirectory/index.php?url=$1 [L,QSA]'
 
 Creating Modules
 ================
-For steps on how to create modules, see Creating Modules
+For steps on how to create modules, see [Creating Modules](https://github.com/DeltaWolf7/Arc/wiki/Creating-Modules)
