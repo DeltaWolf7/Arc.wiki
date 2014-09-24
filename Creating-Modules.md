@@ -5,7 +5,7 @@ Arc can install pre-packed modules by using the shipped installer. This module i
 The installer expects a Zip archive containing the correct module layout and Sql (if required).
 
 
-Make Up Of A Module
+Make up of a module
 ===================
 Modules all have the same basic layout.
 
