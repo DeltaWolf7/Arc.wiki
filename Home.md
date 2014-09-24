@@ -21,7 +21,7 @@ Username: 'user@localhost'
 
 Password: 'password'
 
-.htaccess Note
+.htaccess note
 =============
 You will need to modify the the final line of the .htaccess file if you are using a subdirectory.
 
@@ -33,6 +33,6 @@ Change: 'RewriteRule ^(.*)$ /mydirectory/index.php?url=$1 [L,QSA]'
 
 Where 'mydirectory' is the subdirectory you have place Arc. You will also need to specify the subdirectory in the config file.
 
-Creating Modules
+Creating modules
 ================
 For steps on how to create modules, see [Creating Modules](https://github.com/DeltaWolf7/Arc/wiki/Creating-Modules)
