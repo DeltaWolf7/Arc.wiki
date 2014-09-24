@@ -1,6 +1,6 @@
 Welcome to the Arc wiki!
 
-Here you can find some of the information needed for installing an using the Arc framework.
+Here you can find some of the information needed for installing and using Arc.
 
 Requirements
 ============
@@ -10,9 +10,9 @@ Requirements
 
 Installation
 ============
-1. Place all the files on your server in the directory of your wbsite.
-2. Import the provided sql/arc.sql file into your MySQL database.
-3. Modify the config.php.dist file, change the database settings and any other information required.
+1. Place all files on your server, in the root directory of your wbsite.
+2. Import the provided sql/arc.sql file into your database.
+3. Modify the config.php.dist file changing the database settings and any other information required.
 4. Rename the config.php.dist to config.php.
 
 Default username/password
@@ -23,13 +23,15 @@ Password: 'password'
 
 .htaccess Note
 =============
-You will need to modify the the final line of the .htaccess file if your using subdirectories.
+You will need to modify the the final line of the .htaccess file if you are using a subdirectory.
 
 This is only required if you have not installed Arc in the root of your site.
 
 Original line: 'RewriteRule ^(.*)$ /index.php?url=$1 [L,QSA]'
 
 Change: 'RewriteRule ^(.*)$ /mydirectory/index.php?url=$1 [L,QSA]'
+
+Where 'mydirectory' is the subdirectory you have place Arc. You will also need to specify the subdirectory in the config file.
 
 Creating Modules
 ================
