@@ -8,7 +8,7 @@ The installer expects a Zip archive containing the correct module layout and Sql
 Make Up Of A Module
 ===================
 Modules all have the same basic layout.
-'''
+
 {Arc module directory} >
 
                        {classes directory}
@@ -24,5 +24,4 @@ Modules all have the same basic layout.
                           {js directory} if the module contains custom JavaScript
 
                           {administration directory} if the module added administrative features
-'''
   
