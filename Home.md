@@ -33,6 +33,23 @@ Change: 'RewriteRule ^(.*)$ /mydirectory/index.php?url=$1 [L,QSA]'
 
 Where 'mydirectory' is the subdirectory you have place Arc. You will also need to specify the subdirectory in the config file.
 
-Creating modules
-================
-For steps on how to create modules, see [Creating Modules](https://github.com/DeltaWolf7/Arc/wiki/Creating-Modules)
+Module introduction
+============
+Arc can install pre-packed modules by using the shipped installer. This module is only visible to site Administrators.<br />
+The installer expects a Zip archive containing the correct module layout and Sql (if required).
+
+
+Make up of a module
+===================
+Modules all have the same basic layout.<br />
+{folder name} designates a directory and - designates a file.<br /><br />
+{Arc module directory} -><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{classes} -><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- dispatch.php (Processes AJAX callbacks)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- index.php (The default module file)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- info.php (Module and menu information)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{css} -> (if the module contains custom CSS)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{js} -> (if the module contains custom JavaScript)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{administration} -> (if the module has administrative features)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{sql} -> (directory used during installation of the module)          
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- install.sql (File used during installation for setting up the database)
