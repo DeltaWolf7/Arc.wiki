@@ -4,4 +4,4 @@ Outputs the css path and code for using in the header of the user selected theme
 <h4>Parameters</h4>
 No parameters.
 <h4>Usage</h4>
-<code>arcGetUser();</code>
+<code>Not used outside of Arc</code>
