@@ -22,12 +22,3 @@ Modules all have the same basic layout.<br />
 
 Functions
 ===================
-
-
-<h3>arcGetPath</h3>
-<h4>Description</h4>
-Return root document path of Arc or the root web path depending on parameter.
-<h4>Parameters</h4>
-No parameter or false will return the root web path and true will return the root document path.
-<h4>Usage</h4>
-<code>echo arcGetPath(); or echo arcGetPath(true);</code>
